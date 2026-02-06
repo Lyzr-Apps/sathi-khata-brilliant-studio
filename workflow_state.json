@@ -6,7 +6,7 @@
       "name": "Business Companion Manager",
       "type": "manager",
       "status": "active",
-      "has_whatsapp": true,
+      "has_whatsapp": false,
       "managed_agents": [
         "698598c4f7f7d3ffa5d8658c",
         "698598d81caa4e686dd66f90",
@@ -54,10 +54,11 @@
   ],
   "integrations": {
     "whatsapp": {
-      "enabled": true,
+      "enabled": false,
       "tool_source": "composio",
       "used_by": "Business Companion Manager",
-      "actions": ["WHATSAPP_SEND_MESSAGE"]
+      "actions": ["WHATSAPP_SEND_MESSAGE"],
+      "note": "Disabled per user request"
     }
   },
   "created_at": "2026-02-06T00:00:00Z",
