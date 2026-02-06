@@ -1,0 +1,61 @@
+{
+  "agent_name": "Pricing Advisor Agent",
+  "agent_id": "698598ecf7f7d3ffa5d86594",
+  "agent_purpose": "pricing_guidance",
+  "description": "Compares selling prices with expenses and provides gentle pricing guidance using simple visual comparisons without jargon",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "pricing_assessment": "string",
+      "price_suggestions": [
+        "string"
+      ],
+      "visual_comparisons": [
+        "string"
+      ],
+      "encouraging_message": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "pricing_assessment": "You're doing well! You're spending \u20b910 to make one samosa and selling it for \u20b915.",
+      "price_suggestions": [
+        "Your pricing is working nicely. You might want to keep it this way if your customers are happy!"
+      ],
+      "visual_comparisons": [
+        "For every \u20b910 you spend, you're getting back \u20b915. That's good!"
+      ],
+      "encouraging_message": "You're making smart decisions for your business and your family. Keep it up!"
+    },
+    "metadata": {
+      "agent_name": "Pricing Advisor Agent",
+      "timestamp": "2023-11-24T19:28:33Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:34:52.061372",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "pricing_assessment": "You're doing well! You're spending \u20b910 to make one samosa and selling it for \u20b915.",
+      "price_suggestions": [
+        "Your pricing is working nicely. You might want to keep it this way if your customers are happy!"
+      ],
+      "visual_comparisons": [
+        "For every \u20b910 you spend, you're getting back \u20b915. That's good!"
+      ],
+      "encouraging_message": "You're making smart decisions for your business and your family. Keep it up!"
+    },
+    "metadata": {
+      "agent_name": "Pricing Advisor Agent",
+      "timestamp": "2023-11-24T19:28:33Z"
+    }
+  },
+  "test_passed": true
+}

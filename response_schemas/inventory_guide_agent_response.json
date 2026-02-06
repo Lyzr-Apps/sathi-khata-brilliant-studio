@@ -1,0 +1,57 @@
+{
+  "agent_name": "Inventory Guide Agent",
+  "agent_id": "69859900f7f7d3ffa5d86597",
+  "agent_purpose": "inventory_management",
+  "description": "Analyzes sales patterns to suggest restocking times with gentle, optional suggestions that help users stay prepared",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "inventory_status": "string",
+      "restock_suggestions": [
+        "string"
+      ],
+      "sales_based_insights": "string",
+      "helpful_note": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "inventory_status": "You're doing a great job managing your samosa ingredients! You currently have enough supplies to make 50 more samosas.",
+      "restock_suggestions": [
+        "You might want to consider restocking your ingredients in a few days to avoid running low, especially if sales continue at the current pace.",
+        "It could be a good idea to check for any bulk purchase discounts or deals for freshness."
+      ],
+      "sales_based_insights": "Since you're selling 20-25 samosas daily, you might find your current stock lasting for the next two days.",
+      "helpful_note": "You're doing wonderfully by keeping track of your sales and inventory. Staying ahead with your stock is such a smart move!"
+    },
+    "metadata": {
+      "agent_name": "Inventory Guide Agent",
+      "timestamp": "2023-10-30T14:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:34:56.376055",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "inventory_status": "You're doing a great job managing your samosa ingredients! You currently have enough supplies to make 50 more samosas.",
+      "restock_suggestions": [
+        "You might want to consider restocking your ingredients in a few days to avoid running low, especially if sales continue at the current pace.",
+        "It could be a good idea to check for any bulk purchase discounts or deals for freshness."
+      ],
+      "sales_based_insights": "Since you're selling 20-25 samosas daily, you might find your current stock lasting for the next two days.",
+      "helpful_note": "You're doing wonderfully by keeping track of your sales and inventory. Staying ahead with your stock is such a smart move!"
+    },
+    "metadata": {
+      "agent_name": "Inventory Guide Agent",
+      "timestamp": "2023-10-30T14:00:00Z"
+    }
+  },
+  "test_passed": true
+}

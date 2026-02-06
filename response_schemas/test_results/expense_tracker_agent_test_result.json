@@ -1,0 +1,27 @@
+{
+  "agent_name": "Expense Tracker Agent",
+  "agent_id": "698598d81caa4e686dd66f90",
+  "test_message": "This week I spent 500 rupees on vegetables, 200 on gas, and 100 on travel.",
+  "expected_purpose": "Tracks spending patterns",
+  "timestamp": "2026-02-06T07:34:49.695379",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "spending_summary": "This week, most of your spending was on vegetables, followed by gas and travel.",
+      "cost_alerts": [],
+      "spending_categories": [
+        "Vegetables: 500 rupees",
+        "Gas: 200 rupees",
+        "Travel: 100 rupees"
+      ],
+      "supportive_note": "You're doing a great job managing different areas of your budget! Keep up the good balance, and don't hesitate to find little ways to save more if you spot them. Remember, every bit counts!"
+    },
+    "metadata": {
+      "agent_name": "Expense Tracker Agent",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"spending_summary\": \"This week, most of your spending was on vegetables, followed by gas and travel.\",\n    \"cost_alerts\": [],\n    \"spending_categories\": [\n      \"Vegetables: 500 rupees\",\n      \"Gas: 200 rupees\",\n      \"Travel: 100 rupees\"\n    ],\n    \"supportive_note\": \"You're doing a great job managing different areas of your budget! Keep up the good balance, and don't hesitate to find little ways to save more if you spot them. Remember, every bit counts!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Expense Tracker Agent\",\n    \"timestamp\": \"2023-10-05T14:48:00Z\"\n  }\n}"
+}

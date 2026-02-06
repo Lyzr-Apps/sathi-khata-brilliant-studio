@@ -1,0 +1,66 @@
+{
+  "workflow_created": true,
+  "agents": {
+    "manager": {
+      "agent_id": "6985991ba791e6e318b8df96",
+      "name": "Business Companion Manager",
+      "type": "manager",
+      "status": "active",
+      "has_whatsapp": true,
+      "managed_agents": [
+        "698598c4f7f7d3ffa5d8658c",
+        "698598d81caa4e686dd66f90",
+        "698598ecf7f7d3ffa5d86594",
+        "69859900f7f7d3ffa5d86597"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "698598c4f7f7d3ffa5d8658c",
+        "name": "Sales Insights Agent",
+        "type": "sub_agent",
+        "status": "active",
+        "purpose": "sales_insights"
+      },
+      {
+        "agent_id": "698598d81caa4e686dd66f90",
+        "name": "Expense Tracker Agent",
+        "type": "sub_agent",
+        "status": "active",
+        "purpose": "expense_tracking"
+      },
+      {
+        "agent_id": "698598ecf7f7d3ffa5d86594",
+        "name": "Pricing Advisor Agent",
+        "type": "sub_agent",
+        "status": "active",
+        "purpose": "pricing_guidance"
+      },
+      {
+        "agent_id": "69859900f7f7d3ffa5d86597",
+        "name": "Inventory Guide Agent",
+        "type": "sub_agent",
+        "status": "active",
+        "purpose": "inventory_management"
+      }
+    ]
+  },
+  "response_schemas": [
+    "response_schemas/business_companion_manager_response.json",
+    "response_schemas/sales_insights_agent_response.json",
+    "response_schemas/expense_tracker_agent_response.json",
+    "response_schemas/pricing_advisor_agent_response.json",
+    "response_schemas/inventory_guide_agent_response.json"
+  ],
+  "integrations": {
+    "whatsapp": {
+      "enabled": true,
+      "tool_source": "composio",
+      "used_by": "Business Companion Manager",
+      "actions": ["WHATSAPP_SEND_MESSAGE"]
+    }
+  },
+  "created_at": "2026-02-06T00:00:00Z",
+  "total_agents": 5,
+  "architecture": "Manager-Subagent (1 Manager + 4 Sub-agents)"
+}

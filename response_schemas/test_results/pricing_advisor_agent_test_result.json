@@ -1,0 +1,27 @@
+{
+  "agent_name": "Pricing Advisor Agent",
+  "agent_id": "698598ecf7f7d3ffa5d86594",
+  "test_message": "I spend 10 rupees to make one samosa and sell it for 15 rupees. Is this good?",
+  "expected_purpose": "Advises on pricing",
+  "timestamp": "2026-02-06T07:34:52.060724",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "pricing_assessment": "You're doing well! You're spending \u20b910 to make one samosa and selling it for \u20b915.",
+      "price_suggestions": [
+        "Your pricing is working nicely. You might want to keep it this way if your customers are happy!"
+      ],
+      "visual_comparisons": [
+        "For every \u20b910 you spend, you're getting back \u20b915. That's good!"
+      ],
+      "encouraging_message": "You're making smart decisions for your business and your family. Keep it up!"
+    },
+    "metadata": {
+      "agent_name": "Pricing Advisor Agent",
+      "timestamp": "2023-11-24T19:28:33Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"pricing_assessment\": \"You're doing well! You're spending \u20b910 to make one samosa and selling it for \u20b915.\",\n    \"price_suggestions\": [\"Your pricing is working nicely. You might want to keep it this way if your customers are happy!\"],\n    \"visual_comparisons\": [\"For every \u20b910 you spend, you're getting back \u20b915. That's good!\"],\n    \"encouraging_message\": \"You're making smart decisions for your business and your family. Keep it up!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Pricing Advisor Agent\",\n    \"timestamp\": \"2023-11-24T19:28:33Z\"\n  }\n}"
+}

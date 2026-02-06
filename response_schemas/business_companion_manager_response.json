@@ -1,0 +1,59 @@
+{
+  "agent_name": "Business Companion Manager",
+  "agent_id": "6985991ba791e6e318b8df96",
+  "agent_purpose": "manager_coordinator",
+  "description": "Coordinates all sub-agents to provide unified, emotionally supportive business guidance with simple language and warm tone",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "unified_guidance": "string",
+      "key_highlights": [
+        "string"
+      ],
+      "action_suggestions": [
+        "string"
+      ],
+      "emotional_support": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "agents_consulted": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "unified_guidance": "To enhance your home business, focus on creating appealing, budget-friendly product bundles. Consider combining popular items to give your loyal customers an exciting offer, encouraging them to purchase more. Make sure your packaging is attractive and easy to open, just like how you neatly wrap up gifts during festival seasons.",
+      "key_highlights": [
+        "Bundle products to increase sales.",
+        "Use eye-catching packaging.",
+        "Create offers similar to festive gifts."
+      ],
+      "action_suggestions": [
+        "Identify popular products to bundle together.",
+        "Design simple, festive-style packaging for your bundles.",
+        "Create special offers for loyal customers."
+      ],
+      "emotional_support": "You're doing an amazing job running your home business! Remember, each small step you take is leading to big success. Keep using your creativity and passion, and feel proud of the progress you're making."
+    },
+    "metadata": {
+      "agent_name": "Business Companion Manager",
+      "timestamp": "2023-10-22T14:30:00Z",
+      "agents_consulted": [
+        "Sales",
+        "Expense",
+        "Pricing"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:34:24.821694",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"unified_guidance\": \"This week, your business has seen positive activity! Your samosas have been especially popular, outpacing pickle jars in sales. You should consider keeping a close eye on your ingredient costs and adjust as necessary. Make sure that your pricing reflects not just the hard work that goes into your products but also leaves you with a little extra for your family's needs. As for your inventory, you might want to prepare additional samosa ingredients and ensure you have enough supplies for your pickles. Your attention to managing different aspects of the business shows growth and dedication.\",\n    \"key_highlights\": [\n      \"Samosas were top sellers this week.\",\n      \"Focus on managing ingredient costs effectively.\",\n      \"Ensure pricing leaves room for family essentials and small savings.\",\n      \"Check inventory stock for next week\u2019s demand.\"\n    ],\n    \"action_suggestions\": [\n      \"Explore more creative marketing for your samosas since they are popular.\",\n      \"Review ingredient costs and make necessary adjustments.\",\n      \"Check if your current pricing gives you enough for all your needs.\",\n      \"Prepare ahead with ingredients for the next batch of samosas.\"\n    ],\n    \"emotional_support\": \"Well done on your achievements this week! Every sale is a step forward. Continue sharing your delicious food with the community, and remember you're doing an amazing job balancing everything. Your dedication is truly inspiring!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Business Companion Manager\",\n    \"timestamp\": \"2023-11-27T15:00:00Z\",\n    \"agents_consulted\": [\n      \"Sales Insights Agent\",\n      \"Expense Tracker Agent\",\n      \"Pricing Advisor Agent\",\n      \"Inventory Guide Agent\"\n    ]\n  }\n}\n```"
+  },
+  "test_passed": false
+}

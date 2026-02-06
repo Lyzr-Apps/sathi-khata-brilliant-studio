@@ -19,6 +19,10 @@ const config = {
   	},
   	extend: {
   		colors: {
+  			cream: {
+  				'50': '#FFFBF5',
+  				'100': '#FFF7EB',
+  			},
   			border: 'hsl(var(--border))',
   			input: 'hsl(var(--input))',
   			ring: 'hsl(var(--ring))',

@@ -1,0 +1,61 @@
+{
+  "agent_name": "Expense Tracker Agent",
+  "agent_id": "698598d81caa4e686dd66f90",
+  "agent_purpose": "expense_tracking",
+  "description": "Analyzes expense patterns and provides gentle alerts about rising costs using warm, non-judgmental language",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "spending_summary": "string",
+      "cost_alerts": [
+        "any"
+      ],
+      "spending_categories": [
+        "string"
+      ],
+      "supportive_note": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "spending_summary": "This week, most of your spending was on vegetables, followed by gas and travel.",
+      "cost_alerts": [],
+      "spending_categories": [
+        "Vegetables: 500 rupees",
+        "Gas: 200 rupees",
+        "Travel: 100 rupees"
+      ],
+      "supportive_note": "You're doing a great job managing different areas of your budget! Keep up the good balance, and don't hesitate to find little ways to save more if you spot them. Remember, every bit counts!"
+    },
+    "metadata": {
+      "agent_name": "Expense Tracker Agent",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:34:49.695770",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "spending_summary": "This week, most of your spending was on vegetables, followed by gas and travel.",
+      "cost_alerts": [],
+      "spending_categories": [
+        "Vegetables: 500 rupees",
+        "Gas: 200 rupees",
+        "Travel: 100 rupees"
+      ],
+      "supportive_note": "You're doing a great job managing different areas of your budget! Keep up the good balance, and don't hesitate to find little ways to save more if you spot them. Remember, every bit counts!"
+    },
+    "metadata": {
+      "agent_name": "Expense Tracker Agent",
+      "timestamp": "2023-10-05T14:48:00Z"
+    }
+  },
+  "test_passed": true
+}

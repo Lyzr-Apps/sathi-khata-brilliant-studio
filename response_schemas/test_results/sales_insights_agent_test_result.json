@@ -1,0 +1,26 @@
+{
+  "agent_name": "Sales Insights Agent",
+  "agent_id": "698598c4f7f7d3ffa5d8658c",
+  "test_message": "I sold 20 samosas this week, 15 last week. Also sold 10 pickle jars this week.",
+  "expected_purpose": "Analyzes sales patterns",
+  "timestamp": "2026-02-06T07:34:46.731403",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "insights": "You're doing wonderfully! Your samosas sold 5 more this week compared to last week, which shows your efforts are paying off.",
+      "top_selling_items": [
+        "Samosas",
+        "Pickle Jars"
+      ],
+      "trends": "Your samosas are popular, and the demand is growing each week. Pickle jars are also a hit, adding a tasty twist to your offerings!",
+      "encouragement": "Great job on increasing your samosa sales! Your hard work and dedication are clearly visible. Keep up the amazing work, and continue to shine!"
+    },
+    "metadata": {
+      "agent_name": "Sales Insights Agent",
+      "timestamp": "2023-11-29T11:47:07"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"insights\": \"You're doing wonderfully! Your samosas sold 5 more this week compared to last week, which shows your efforts are paying off.\",\n    \"top_selling_items\": [\"Samosas\", \"Pickle Jars\"],\n    \"trends\": \"Your samosas are popular, and the demand is growing each week. Pickle jars are also a hit, adding a tasty twist to your offerings!\",\n    \"encouragement\": \"Great job on increasing your samosa sales! Your hard work and dedication are clearly visible. Keep up the amazing work, and continue to shine!\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Sales Insights Agent\",\n    \"timestamp\": \"2023-11-29T11:47:07\"\n  }\n}"
+}

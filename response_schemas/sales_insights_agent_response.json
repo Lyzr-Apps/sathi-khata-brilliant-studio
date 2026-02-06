@@ -1,0 +1,57 @@
+{
+  "agent_name": "Sales Insights Agent",
+  "agent_id": "698598c4f7f7d3ffa5d8658c",
+  "agent_purpose": "sales_insights",
+  "description": "Analyzes sales data patterns and provides simple, encouraging insights about which items sell most and daily/weekly trends",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "insights": "string",
+      "top_selling_items": [
+        "string"
+      ],
+      "trends": "string",
+      "encouragement": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "insights": "You're doing wonderfully! Your samosas sold 5 more this week compared to last week, which shows your efforts are paying off.",
+      "top_selling_items": [
+        "Samosas",
+        "Pickle Jars"
+      ],
+      "trends": "Your samosas are popular, and the demand is growing each week. Pickle jars are also a hit, adding a tasty twist to your offerings!",
+      "encouragement": "Great job on increasing your samosa sales! Your hard work and dedication are clearly visible. Keep up the amazing work, and continue to shine!"
+    },
+    "metadata": {
+      "agent_name": "Sales Insights Agent",
+      "timestamp": "2023-11-29T11:47:07"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:34:46.731943",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "insights": "You're doing wonderfully! Your samosas sold 5 more this week compared to last week, which shows your efforts are paying off.",
+      "top_selling_items": [
+        "Samosas",
+        "Pickle Jars"
+      ],
+      "trends": "Your samosas are popular, and the demand is growing each week. Pickle jars are also a hit, adding a tasty twist to your offerings!",
+      "encouragement": "Great job on increasing your samosa sales! Your hard work and dedication are clearly visible. Keep up the amazing work, and continue to shine!"
+    },
+    "metadata": {
+      "agent_name": "Sales Insights Agent",
+      "timestamp": "2023-11-29T11:47:07"
+    }
+  },
+  "test_passed": true
+}
